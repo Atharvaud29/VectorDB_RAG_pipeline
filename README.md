@@ -1,0 +1,1 @@
+## Build RAG Pipeline From Scratch-Data Ingestion to Vector DB Pipeline
